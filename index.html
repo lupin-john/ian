@@ -23,7 +23,7 @@ p{margin:0}a{color:inherit;text-decoration:none}.sub{color:var(--soft);font-size
 .vid+.vid{margin-top:18px}
 .vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#e4e6e6}
 .vid p{padding:14px 20px 16px;font-weight:500;font-size:17px;line-height:1.4}
-#said strong{font-size:18px;margin-bottom:2px}
+#tmi strong,#said strong{font-size:18px;margin-bottom:2px}
 section{margin-top:18px;padding:20px 20px 8px;background:var(--glass);border:1px solid var(--line);border-radius:18px}
 h3{font:500 22px/1.2 "IBM Plex Sans KR",sans-serif;margin:34px 0 12px}
 ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line)}
@@ -33,13 +33,14 @@ li b{font:500 19px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;letter-spacing:
 <h1>이안</h1>
 <div id="next"></div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/videoseries?list=UULF7Q3HUnJA3nvjZR2JeMn2Cw&hl=ko" title="하츠투하츠 최신 영상" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>최신 영상</p></div>
+<section><h2>이안 TMI</h2><ul id="tmi"></ul></section>
 <section><h2>이안이 한 말</h2><ul id="said"></ul></section>
 <section><h2>일정</h2><ul class="e" id="plan"></ul></section>
 <section><h2>위버스</h2><ul id="wv"></ul></section>
 <h3>이안 영상</h3><div id="vids"></div>
 <section><h2>공식 링크</h2><ul><li><a href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></li><li><a href="https://www.youtube.com/@hearts2hearts.official">유튜브 열기</a></li></ul></section>
  <p class="sub" id="checked" style="margin-top:20px"></p>
- <p class="sub">팬이 만든 비공식 페이지예요. 영상은 하츠투하츠 공식 유튜브에서 바로 나와요. 이안이 한 말은 기사와 팬들이 나무위키에 정리한 기록을 보고 짧게 옮긴 거라 실제 말투와 달라요. 누르면 원래 글이나 라이브의 그 장면으로 가요.</p>
+ <p class="sub">팬이 만든 비공식 페이지예요. 영상은 하츠투하츠 공식 유튜브에서 바로 나와요. TMI와 이안이 한 말은 기사와 팬들이 나무위키에 정리한 기록을 보고 짧게 옮긴 거라 실제 말투와 달라요. 누르면 원래 글이나 라이브의 그 장면으로 가요.</p>
 </main>
 <script>
 {
@@ -53,14 +54,14 @@ const left=d=>num(d)-num(kst());
 const day=d=>(d.slice(0,4)===kst().slice(0,4)?'':d.slice(0,4)+'년 ')+`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
 const when=e=>e.tbd||day(e.date)+` (${'일월화수목금토'[new Date(num(e.date)*864e5).getUTCDay()]})`+(e.time?' '+e.time:'');
 const dd=e=>{const n=left(e.date);return e.tbd?'미정':n>0?'D-'+n:'오늘'};
-let data={events:[],ianVideos:[],weverse:[],said:[]};
+let data={events:[],ianVideos:[],weverse:[],said:[],tmi:[]};
 function draw(){
  const t=kst(),y=+t.slice(0,4),b=t<=y+'-10-09'?y:y+1;
  const up=[...data.events.filter(e=>ok(e.date)),{date:b+'-10-09',title:'이안 생일',place:'만 '+(b-2009)+'살'}].filter(e=>left(e.date)>=0).sort((a,c)=>a.date<c.date?-1:1);
  const n=up.find(e=>!e.tbd);
  $('next').replaceChildren(el('div','dday',dd(n)),el('div','',link(n.url,el('strong','',n.title)),el('p','',when(n)),n.place?el('p','sub',n.place):null));
  $('plan').replaceChildren(...up.map(e=>el('li','',link(e.url,el('b','',dd(e)),el('span','',el('strong','',e.title),el('span','sub',when(e)))))));
- $('said').replaceChildren(...data.said.slice(0,12).map(q=>el('li','',link(q.url,el('span','',el('strong','',q.text),el('span','sub',[q.source,ok(q.date)?day(q.date):''].filter(Boolean).join(' · ')))))));
+ for(const [k,n] of [['tmi',15],['said',6]])$(k).replaceChildren(...data[k].slice(0,n).map(q=>el('li','',link(q.url,el('span','',el('strong','',q.text),el('span','sub',[q.source,ok(q.date)?day(q.date):''].filter(Boolean).join(' · ')))))));
  $('wv').replaceChildren(...data.weverse.map(w=>el('li','',link(w.url,el('span','',el('strong','',w.title),el('span','sub',ok(w.date)?day(w.date):''))))));
  if(Date.parse(data.checkedAt||''))$('checked').textContent='일정과 위버스 마지막 확인: '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(data.checkedAt));
 }

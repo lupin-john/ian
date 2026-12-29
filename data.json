@@ -62,6 +62,73 @@
   ],
   "said": [
     {
+      "date": "2026-12-06",
+      "text": "상을 받을 때마다, 받은 사랑에 어울리는 사람이 되고 싶다는 생각이 든대요.",
+      "source": "AAA 수상 소감",
+      "url": "https://www.starnewskorea.com/star/2026/12/07/2026120623595662790"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "내년에는 하츄들을 더 많이 만나러 가고 싶대요.",
+      "source": "AAA 인터뷰",
+      "url": "https://www.starnewskorea.com/music/2026/12/06/2026120512571563846"
+    },
+    {
+      "date": "2026-06-22",
+      "text": "북미 쇼케이스에서 팬들이 RUDE!를 크게 따라 불러 줘서 정말 뿌듯했대요.",
+      "source": "레몬탱 쇼케이스",
+      "url": "https://isplus.com/article/view/isp202606220146"
+    }
+  ],
+  "tmi": [
+    {
+      "date": "2026-09-30",
+      "text": "고양이 아루를 키운대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-241915999?&begin=485"
+    },
+    {
+      "text": "외동이라 어릴 때 자매가 있는 친구가 부러웠대요.",
+      "source": "위버스",
+      "url": "https://namu.wiki/w/%EC%9D%B4%EC%95%88(Hearts2Hearts)"
+    },
+    {
+      "date": "2026-07-14",
+      "text": "사진을 100~200장씩 찍어서 고르는 데 한참 걸린대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-235750264?&begin=3565"
+    },
+    {
+      "text": "생일이 한글날이라 자부심이 있대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/4-242343187?hl=ko&begin=3019"
+    },
+    {
+      "text": "금발이랑 핑크 머리를 해 보고 싶대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/0-177625891?&begin=3483"
+    },
+    {
+      "text": "좌우명은 하고 싶은 거 다 하면서 살자래요.",
+      "source": "유튜브",
+      "url": "https://youtu.be/M3bXQeTZOmI?t=1505"
+    },
+    {
+      "text": "먹방을 해 보는 게 소원이래요.",
+      "source": "위버스",
+      "url": "https://weverse.io/hearts2hearts/artist/3-213988195/comment/3-421031081"
+    },
+    {
+      "text": "개구리를 정말 좋아한대요.",
+      "source": "유튜브",
+      "url": "https://youtu.be/pX9T3fBfAlE?t=208"
+    },
+    {
+      "text": "비 오는 날 냄새랑 빗소리를 좋아한대요.",
+      "source": "위버스",
+      "url": "https://weverse.io/hearts2hearts/artist/3-227407112/comment/4-464602666"
+    },
+    {
       "date": "2026-12-17",
       "text": "겨울 간식은 어묵이 좋대요. 따뜻한 국물이 넘어가는 느낌이 좋아서래요.",
       "source": "위버스 라이브",
@@ -86,18 +153,6 @@
       "url": "https://weverse.io/hearts2hearts/live/3-244987627?&begin=420"
     },
     {
-      "date": "2026-12-06",
-      "text": "상을 받을 때마다, 받은 사랑에 어울리는 사람이 되고 싶다는 생각이 든대요.",
-      "source": "AAA 수상 소감",
-      "url": "https://www.starnewskorea.com/star/2026/12/07/2026120623595662790"
-    },
-    {
-      "date": "2026-12-05",
-      "text": "내년에는 하츄들을 더 많이 만나러 가고 싶대요.",
-      "source": "AAA 인터뷰",
-      "url": "https://www.starnewskorea.com/music/2026/12/06/2026120512571563846"
-    },
-    {
       "date": "2026-07-14",
       "text": "탄산음료는 제로가 더 맛있대요.",
       "source": "위버스 라이브",
@@ -108,12 +163,6 @@
       "text": "영화보다 드라마를 더 좋아한대요.",
       "source": "위버스 라이브",
       "url": "https://weverse.io/hearts2hearts/live/3-235750264?&begin=2189"
-    },
-    {
-      "date": "2026-06-22",
-      "text": "북미 쇼케이스에서 팬들이 RUDE!를 크게 따라 불러 줘서 정말 뿌듯했대요.",
-      "source": "레몬탱 쇼케이스",
-      "url": "https://isplus.com/article/view/isp202606220146"
     }
   ]
 }
