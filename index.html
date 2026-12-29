@@ -36,19 +36,43 @@ nav a:hover,.out:hover,.back:hover{background:#fff}nav b{font-weight:600;font-si
 .back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border:1px solid var(--line);border-radius:22px;background:var(--glass);font-size:16px}
 .back::before{content:"";width:8px;height:8px;border:solid;border-width:0 0 1.5px 1.5px;transform:rotate(45deg)}
 .out{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:18px;border:1px solid var(--line);border-radius:14px;background:var(--glass);font-weight:500}
-.note{margin-top:18px}
+.note{margin-top:18px}nav .wide{grid-column:1/-1;min-height:92px}nav .on{background:var(--ink);color:#fff}nav .on span{color:#dfe7e3}
+ol{margin:0;padding:0;list-style:none;counter-reset:n}ol li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 10px;padding:14px 0;counter-increment:n}
+ol li::before{content:counter(n);font:500 19px/1.35 "Inter Tight",sans-serif;color:var(--soft)}ol li>*{display:block;min-height:0;padding:0;grid-column:2}ol li::before{grid-column:1;grid-row:1/3}ol strong{font-weight:600}ol p{color:var(--soft);font-size:16px}
+dl{margin:0;padding:12px 0 14px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px}dt{color:var(--soft)}dd{margin:0;font-weight:500}
+.page .pad{padding-block:18px 8px}.pad p{margin-bottom:10px}.pad b{font-size:18px}
+.tk{padding:20px;background:var(--glass);border:1px solid var(--line);border-radius:18px}.tk+.tk{margin-top:12px}.tk h3{font-size:21px;font-weight:600;line-height:1.35;margin:4px 0 12px}.tk em{font-style:normal;font-weight:600;color:#0f5c43}.tk .out{background:var(--ink);color:#fff}.tk dl{border:0;padding:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
 <div id="home">
 <h1>이안</h1>
 <div id="next"></div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/videoseries?list=UULF7Q3HUnJA3nvjZR2JeMn2Cw&hl=ko" title="하츠투하츠 최신 영상" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>최신 영상</p></div>
-<nav aria-label="메뉴"><a href="#videos"><b>영상</b><span>이안이 나온 영상</span></a><a href="#tmi-list"><b>TMI</b><span id="n-tmi">직접 한 말</span></a><a href="#plan-list"><b>일정</b><span id="n-plan">다가오는 날</span></a><a href="#weverse"><b>위버스</b><span id="n-wv">이안이 쓴 글</span></a></nav>
+<nav aria-label="메뉴"><a href="#ticket" class="wide"><b>예매</b><span id="n-ticket">팬싸랑 콘서트 가는 방법</span></a><a href="#videos"><b>영상</b><span>이안이 나온 영상</span></a><a href="#tmi-list"><b>TMI</b><span id="n-tmi">직접 한 말</span></a><a href="#plan-list"><b>일정</b><span id="n-plan">다가오는 날</span></a><a href="#weverse"><b>위버스</b><span id="n-wv">이안이 쓴 글</span></a></nav>
 </div>
 <div class="page" id="p-videos" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">영상</h1><div id="vids"></div><a class="out" href="https://www.youtube.com/@hearts2hearts.official">유튜브 채널 열기</a></div>
 <div class="page" id="p-tmi-list" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">TMI</h1><section><ul id="tmi"></ul></section><h2>활동하면서 한 말</h2><section><ul id="said"></ul></section>
 <p class="sub note">기사와 팬들이 나무위키에 정리한 기록을 보고 짧게 옮긴 거라 실제 말투와 달라요. 누르면 원래 글이나 라이브로 가요.</p></div>
 <div class="page" id="p-plan-list" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">일정</h1><section><ul class="e" id="plan"></ul></section><p class="sub note" id="checked"></p></div>
+<div class="page" id="p-ticket" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">예매</h1>
+<h2 style="margin-top:0">지금 신청할 수 있는 것</h2><div id="tickets"></div>
+<h2>팬사인회 가는 방법</h2><section><ol>
+<li><strong>공지가 떠요</strong><p>새 앨범이 나올 때 많이 열려요. 뮤직아트, 위드뮤 같은 음반 가게가 공지해요.</p></li>
+<li><strong>기간 안에 그 가게에서 앨범을 사요</strong><p>응모 기간이 3일쯤으로 짧아요. 꼭 공지에 나온 가게에서 사야 해요.</p></li>
+<li><strong>추첨을 기다려요</strong><p>공개 팬싸는 50명쯤 뽑았어요. 발표는 마감한 날이나 다음 날 나왔어요.</p></li>
+<li><strong>당첨되면 가요</strong><p>안 뽑혀도 앨범은 받아요. 여러 장 사도 꼭 당첨되는 건 아니에요.</p></li></ol>
+<dl><dt>드는 돈</dt><dd>앨범 1장 약 15,600원 (레몬탱 기준)</dd><dt>영상통화 팬싸</dt><dd>방법은 같고 집에서 해요</dd></dl></section>
+<h2>콘서트, 팬미팅 가는 방법</h2><section><ol>
+<li><strong>위버스 멤버십에 가입해요</strong><p>이름은 S2U 멤버십 (GL)이에요. 표를 먼저 살 수 있어요.</p></li>
+<li><strong>예매 사이트에서 팬클럽 인증을 해요</strong><p>인증 기간을 놓치면 멤버십이 있어도 먼저 못 사요.</p></li>
+<li><strong>선예매 날 표를 사요</strong><p>멤버십, 예매, 관람하는 사람 이름이 다 같아야 해요.</p></li>
+<li><strong>못 샀으면 일반 예매를 해요</strong><p>멤버십 없이도 되지만 남은 자리만 팔아요.</p></li></ol>
+<dl><dt>멤버십</dt><dd>1년 약 30,000원</dd><dt>표</dt><dd>110,000원 (2026년 팬미팅 기준)</dd></dl></section>
+<h2>멤버십은 언제까지?</h2><section class="pad"><p>팬클럽 인증 기간이 끝나기 전에 가입하고, 공연 날까지 유지해야 해요. 지난번에는 인증 기간이 6일쯤이라 공지를 보고 가입해도 됐어요.</p><p class="sub">2026년 팬미팅 때는 이랬어요.</p>
+<ul class="e"><li><div><b>12.11</b><span>팬클럽 인증 시작</span></div></li><li><div><b>12.17</b><span>인증 마감, 저녁 8시 선예매</span></div></li><li><div><b>12.19</b><span>저녁 8시 일반 예매</span></div></li><li><div><b>2.21</b><span>팬미팅 (22일까지)</span></div></li></ul></section>
+<h2>음악방송 사전녹화</h2><section class="pad"><p>멤버십 회원이 선착순으로 신청해요. 2026년 RUDE! 때는 만 15세 이상만 됐어요.</p></section>
+<a class="out" href="https://shop.weverse.io/ko/shop/KRW/artists/213">위버스샵 열기</a><a class="out" href="https://ticket.melon.com/">멜론티켓 열기</a>
+<p class="sub note">지난 행사를 보고 정리했어요. 가격과 방법은 매번 바뀌니까 공지를 꼭 확인하세요.</p></div>
 <div class="page" id="p-weverse" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">위버스</h1><section><ul id="wv"></ul></section><a class="out" href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></div>
 <p class="sub note">팬이 만든 비공식 페이지예요.</p>
 </main>
@@ -64,7 +88,7 @@ const left=d=>num(d)-num(kst());
 const day=d=>(d.slice(0,4)===kst().slice(0,4)?'':d.slice(0,4)+'년 ')+`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
 const when=e=>e.tbd||day(e.date)+` (${'일월화수목금토'[new Date(num(e.date)*864e5).getUTCDay()]})`+(e.time?' '+e.time:'');
 const dd=e=>{const n=left(e.date);return e.tbd?'미정':n>0?'D-'+n:'오늘'};
-let data={events:[],ianVideos:[],weverse:[],said:[],tmi:[]};
+let data={events:[],ianVideos:[],weverse:[],said:[],tmi:[],tickets:[]};
 function draw(){
  const t=kst(),y=+t.slice(0,4),b=t<=y+'-10-09'?y:y+1;
  const up=[...data.events.filter(e=>ok(e.date)),{date:b+'-10-09',title:'이안 생일',place:'만 '+(b-2009)+'살'}].filter(e=>left(e.date)>=0).sort((a,c)=>a.date<c.date?-1:1);
@@ -73,6 +97,15 @@ function draw(){
  $('plan').replaceChildren(...up.map(e=>el('li','',link(e.url,el('b','',dd(e)),el('span','',el('strong','',e.title),el('span','sub',when(e)))))));
  for(const [k,n] of [['tmi',15],['said',6]])$(k).replaceChildren(...data[k].slice(0,n).map(q=>el('li','',link(q.url,el('span','',el('strong','',q.text),el('span','sub',[q.source,ok(q.date)?day(q.date):''].filter(Boolean).join(' · ')))))));
  if(data.tmi.length)$('n-tmi').textContent=`직접 한 말 ${Math.min(15,data.tmi.length)}개`;
+ // 예매: 마감 시간이 지난 건 맨 뒤로, 행사가 끝난 건 숨겨요
+ const end=k=>Date.parse((k.deadline||k.date+'T23:59')+':00+09:00');
+ const tk=data.tickets.filter(k=>ok(k.date)&&left(k.date)>=0&&!isNaN(end(k))).sort((x,y)=>end(x)-end(y)),open=tk.filter(k=>end(k)>Date.now());
+ const dl=k=>{const n=left(k.deadline?k.deadline.slice(0,10):k.date);return end(k)<=Date.now()?'신청 마감됨':n===0?'오늘 마감':'마감 D-'+n};
+ $('tickets').replaceChildren(...(tk.length?[...open,...tk.filter(k=>!open.includes(k))].map(k=>{
+  const dl2=el('dl');for(const [n,v] of [['언제',when(k)],['어디서',k.place],['얼마',k.price],['멤버십',k.membership],['신청 마감',k.deadline?day(k.deadline.slice(0,10))+' '+k.deadline.slice(11):''],['방법',k.how]])if(v)dl2.append(el('dt','',n),el('dd','',String(v)));
+  const o=link(k.url,'신청하러 가기');o.className='out';
+  return el('div','tk',el('em','',[k.kind,dl(k)].filter(Boolean).join(' · ')),el('h3','',k.title),dl2,o.href&&open.includes(k)?o:null)}):[el('section','pad',el('p','','지금 신청할 수 있는 건 못 찾았어요.'),el('p','sub','새로 열리면 여기에 마감 날짜, 가격, 멤버십이 필요한지까지 나와요.'))]));
+ $('n-ticket').textContent=open.length?`지금 신청 중 ${open.length}개, ${dl(open[0])}`:'팬싸랑 콘서트 가는 방법';$('n-ticket').parentNode.classList.toggle('on',open.length>0);
  $('n-plan').textContent=`다가오는 날 ${up.length}개`;
  if(ok(data.weverse[0]?.date))$('n-wv').textContent='최근 글 '+day(data.weverse[0].date);
  $('wv').replaceChildren(...data.weverse.map(w=>el('li','',link(w.url,el('span','',el('strong','',w.title),el('span','sub',ok(w.date)?day(w.date):''))))));
@@ -86,7 +119,7 @@ function videos(){
 draw();
 fetch('data.json?t='+Math.floor(Date.now()/3e5)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data={...data,...d};draw();go()}).catch(()=>{$('checked').textContent='일정을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.'});
 // 버튼을 누르면 주소 끝(#tmi-list 같은 것)이 바뀌고, 그 칸만 보여 줘요. 휴대폰 뒤로 가기도 돼요
-const pages=['videos','tmi-list','plan-list','weverse'];let now=null;
+const pages=['videos','ticket','tmi-list','plan-list','weverse'];let now=null;
 function go(){
  const h=pages.includes(location.hash.slice(1))?location.hash.slice(1):'home';
  $('home').hidden=h!=='home';for(const p of pages)$('p-'+p).hidden=p!==h;
