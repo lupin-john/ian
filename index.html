@@ -29,18 +29,28 @@ h3{font:500 22px/1.2 "IBM Plex Sans KR",sans-serif;margin:34px 0 12px}
 ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line)}
 li>*{display:grid;gap:14px;align-items:center;min-height:56px;padding:12px 0}.e li>*{grid-template-columns:78px minmax(0,1fr)}
 li b{font:500 19px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;letter-spacing:-.02em;white-space:nowrap}li strong{display:block;font-weight:500;line-height:1.4}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+nav a{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:112px;padding:18px 18px 16px;background:var(--glass);border:1px solid var(--line);border-radius:18px;transition:background .15s}
+nav a:hover,.out:hover,.back:hover{background:#fff}nav b{font-weight:600;font-size:21px;line-height:1.1;letter-spacing:-.01em}nav span{color:var(--soft);font-size:15px;line-height:1.35}
+.page h1{font-size:32px;font-weight:600;letter-spacing:-.02em;margin:26px 0 16px;outline:0}.page h2{margin:32px 0 12px}.page section{margin-top:0;padding:4px 20px}.page li:first-child{border-top:0}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border:1px solid var(--line);border-radius:22px;background:var(--glass);font-size:16px}
+.back::before{content:"";width:8px;height:8px;border:solid;border-width:0 0 1.5px 1.5px;transform:rotate(45deg)}
+.out{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:18px;border:1px solid var(--line);border-radius:14px;background:var(--glass);font-weight:500}
+.note{margin-top:18px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
+<div id="home">
 <h1>이안</h1>
 <div id="next"></div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/videoseries?list=UULF7Q3HUnJA3nvjZR2JeMn2Cw&hl=ko" title="하츠투하츠 최신 영상" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>최신 영상</p></div>
-<section><h2>이안 TMI</h2><ul id="tmi"></ul></section>
-<section><h2>이안이 한 말</h2><ul id="said"></ul></section>
-<section><h2>일정</h2><ul class="e" id="plan"></ul></section>
-<section><h2>위버스</h2><ul id="wv"></ul></section>
-<h3>이안 영상</h3><div id="vids"></div>
-<section><h2>공식 링크</h2><ul><li><a href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></li><li><a href="https://www.youtube.com/@hearts2hearts.official">유튜브 열기</a></li></ul></section>
- <p class="sub" id="checked" style="margin-top:20px"></p>
- <p class="sub">팬이 만든 비공식 페이지예요. 영상은 하츠투하츠 공식 유튜브에서 바로 나와요. TMI와 이안이 한 말은 기사와 팬들이 나무위키에 정리한 기록을 보고 짧게 옮긴 거라 실제 말투와 달라요. 누르면 원래 글이나 라이브의 그 장면으로 가요.</p>
+<nav aria-label="메뉴"><a href="#videos"><b>영상</b><span>이안이 나온 영상</span></a><a href="#tmi-list"><b>TMI</b><span id="n-tmi">직접 한 말</span></a><a href="#plan-list"><b>일정</b><span id="n-plan">다가오는 날</span></a><a href="#weverse"><b>위버스</b><span id="n-wv">이안이 쓴 글</span></a></nav>
+</div>
+<div class="page" id="p-videos" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">영상</h1><div id="vids"></div><a class="out" href="https://www.youtube.com/@hearts2hearts.official">유튜브 채널 열기</a></div>
+<div class="page" id="p-tmi-list" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">TMI</h1><section><ul id="tmi"></ul></section><h2>활동하면서 한 말</h2><section><ul id="said"></ul></section>
+<p class="sub note">기사와 팬들이 나무위키에 정리한 기록을 보고 짧게 옮긴 거라 실제 말투와 달라요. 누르면 원래 글이나 라이브로 가요.</p></div>
+<div class="page" id="p-plan-list" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">일정</h1><section><ul class="e" id="plan"></ul></section><p class="sub note" id="checked"></p></div>
+<div class="page" id="p-weverse" hidden><a class="back" href="#start">뒤로</a><h1 tabindex="-1">위버스</h1><section><ul id="wv"></ul></section><a class="out" href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></div>
+<p class="sub note">팬이 만든 비공식 페이지예요.</p>
 </main>
 <script>
 {
@@ -62,6 +72,9 @@ function draw(){
  $('next').replaceChildren(el('div','dday',dd(n)),el('div','',link(n.url,el('strong','',n.title)),el('p','',when(n)),n.place?el('p','sub',n.place):null));
  $('plan').replaceChildren(...up.map(e=>el('li','',link(e.url,el('b','',dd(e)),el('span','',el('strong','',e.title),el('span','sub',when(e)))))));
  for(const [k,n] of [['tmi',15],['said',6]])$(k).replaceChildren(...data[k].slice(0,n).map(q=>el('li','',link(q.url,el('span','',el('strong','',q.text),el('span','sub',[q.source,ok(q.date)?day(q.date):''].filter(Boolean).join(' · ')))))));
+ if(data.tmi.length)$('n-tmi').textContent=`직접 한 말 ${Math.min(15,data.tmi.length)}개`;
+ $('n-plan').textContent=`다가오는 날 ${up.length}개`;
+ if(ok(data.weverse[0]?.date))$('n-wv').textContent='최근 글 '+day(data.weverse[0].date);
  $('wv').replaceChildren(...data.weverse.map(w=>el('li','',link(w.url,el('span','',el('strong','',w.title),el('span','sub',ok(w.date)?day(w.date):''))))));
  if(Date.parse(data.checkedAt||''))$('checked').textContent='일정과 위버스 마지막 확인: '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(data.checkedAt));
 }
@@ -71,7 +84,17 @@ function videos(){
  $('vids').append(...data.ianVideos.filter(v=>/^[\w-]{11}$/.test(v.id)).slice(0,3).map(v=>{const f=el('iframe');f.referrerPolicy='strict-origin-when-cross-origin';f.allow='encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.loading='lazy';f.title=v.title;f.src='https://www.youtube.com/embed/'+v.id+'?hl=ko';return el('div','vid',f,el('p','',v.title))}));
 }
 draw();
-fetch('data.json?t='+Math.floor(Date.now()/3e5)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data={...data,...d};draw();videos()}).catch(()=>{$('checked').textContent='일정을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.'});
+fetch('data.json?t='+Math.floor(Date.now()/3e5)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data={...data,...d};draw();go()}).catch(()=>{$('checked').textContent='일정을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.'});
+// 버튼을 누르면 주소 끝(#tmi-list 같은 것)이 바뀌고, 그 칸만 보여 줘요. 휴대폰 뒤로 가기도 돼요
+const pages=['videos','tmi-list','plan-list','weverse'];let now=null;
+function go(){
+ const h=pages.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+ $('home').hidden=h!=='home';for(const p of pages)$('p-'+p).hidden=p!==h;
+ if(h==='videos')videos();
+ if(now!==null&&now!==h){scrollTo(0,0);if(h!=='home')$('p-'+h).querySelector('h1').focus({preventScroll:true})}
+ now=h;
+}
+addEventListener('hashchange',go);go();
 let d0=kst();setInterval(()=>{if(kst()!==d0){d0=kst();draw()}},6e4);
 }
 </script>
