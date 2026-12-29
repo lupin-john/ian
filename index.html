@@ -4,39 +4,43 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="하츠투하츠 이안의 다음 일정과 최신 영상을 보는 비공식 팬 페이지">
 <title>이안</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%237fb52a'/><circle cx='11' cy='11' r='4' fill='%23f3ffc4'/></svg>">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<meta name="theme-color" content="#0a2a21">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a2a21'/><circle cx='16' cy='16' r='9' fill='%23f4efe8'/><circle cx='13' cy='13' r='3' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=IBM+Plex+Sans+KR:wght@300;400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#d3ef7c;--ink:#123a26;--soft:#3a5a40;--card:#fff;--pink:#c9184f;--line:#123a2626}
-@media (prefers-color-scheme:dark){:root{--bg:#123c25;--ink:#eefbe0;--soft:#b9d6bd;--card:#0c2a1a;--pink:#ff8fb0;--line:#eefbe02b}}
+:root{color-scheme:dark;--bg:#0a2a21;--ink:#f6f2ea;--soft:#c3d3ca;--glass:#06201896;--line:#f6f2ea2e}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
-main{max-width:620px;margin:auto;padding:22px 16px 48px}
-h1,h2,.pea,#next strong,li b{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
-h1{font-size:28px}h2{font-size:26px;margin:32px 0 10px}p{margin:0}a{color:inherit;text-decoration:none}
-.sub{color:var(--soft);font-size:15px}:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-#next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin:18px 0 26px;min-height:128px}
-.pea{width:clamp(118px,34vw,168px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;white-space:nowrap;color:#4a0a22;font-size:clamp(34px,10vw,50px);background:radial-gradient(circle at 34% 26%,#fff 0 8%,#ffb3c9 32%,#ff7ba2 100%);box-shadow:0 8px 0 #2f6a2255}
-#next strong{display:block;font-size:clamp(25px,7vw,34px);line-height:1.2;margin-bottom:6px}
-.vid{background:var(--card);border-radius:22px;overflow:hidden}
-.vid+.vid{margin-top:16px}
-.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
-.vid p{padding:12px 18px 16px;font-weight:700;font-size:19px;line-height:1.35}
-#more{width:100%;min-height:54px;margin-top:16px;border-radius:27px;border:2px solid var(--ink);background:none;font:inherit;color:inherit;font-weight:700;cursor:pointer}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;background:#0a2a21 url(satin.jpg) center top/cover}
+main{max-width:640px;margin:auto;padding:max(26px,env(safe-area-inset-top)) 20px 64px}
+h1,h2{font-weight:500;line-height:1.2;margin:0;letter-spacing:-.01em}h1{font-size:22px}h2{font-size:22px;margin:0 0 8px}
+p{margin:0}a{color:inherit;text-decoration:none}.sub{color:var(--soft);font-size:15px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+#next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin:30px 0 34px;min-height:132px}
+.pea{width:clamp(122px,34vw,172px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;white-space:nowrap;color:#173a2f;font:600 clamp(33px,9.4vw,48px)/1 "Playfair Display","IBM Plex Sans KR",serif;font-variant-numeric:lining-nums;letter-spacing:-.01em;background:radial-gradient(circle at 32% 24%,#fff 0 5%,#fff0 26%),radial-gradient(circle at 74% 80%,#ffe3dc 0,#ffe3dc00 34%),radial-gradient(circle at 22% 74%,#cfe6e4 0,#cfe6e400 38%),radial-gradient(circle at 42% 36%,#fffdf9 0,#f1ebe2 46%,#cfc8bf 78%,#a8a9a2 100%);box-shadow:0 22px 40px -10px #000a,inset -6px -10px 22px #6f7f7855}
+#next p,#next strong{text-shadow:0 1px 10px #03150f}#next .sub{color:#dbe6df}
+#next strong{display:block;font-weight:600;font-size:clamp(24px,6.6vw,32px);line-height:1.25;letter-spacing:-.02em;margin-bottom:8px}
+.vid{background:var(--glass);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -24px #000c}
+.vid+.vid{margin-top:18px}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#04140f}
+.vid p{padding:14px 20px 16px;font-weight:500;font-size:17px;line-height:1.4}
+#more{width:100%;min-height:54px;margin-top:18px;border-radius:14px;border:1px solid var(--line);background:var(--glass);font:inherit;font-weight:500;color:inherit;cursor:pointer}
+#more:hover{background:#062018d0}
+#rest section{margin-top:18px;padding:20px 20px 8px;background:var(--glass);border:1px solid var(--line);border-radius:18px}
+#rest h3{font:500 22px/1.2 "IBM Plex Sans KR",sans-serif;margin:34px 0 12px}
 ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line)}
-li>*{display:grid;gap:14px;align-items:center;min-height:56px;padding:12px 0}.e li>*{grid-template-columns:72px minmax(0,1fr)}
-li b{font-size:23px;color:var(--pink);white-space:nowrap}li strong{display:block;font-weight:500;line-height:1.4}
+li>*{display:grid;gap:14px;align-items:center;min-height:56px;padding:12px 0}.e li>*{grid-template-columns:78px minmax(0,1fr)}
+li b{font:500 22px/1 "Playfair Display","IBM Plex Sans KR",serif;font-variant-numeric:lining-nums;white-space:nowrap}li strong{display:block;font-weight:500;line-height:1.4}
 </style></head><body><main>
 <h1>이안</h1>
 <div id="next"></div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/videoseries?list=UULF7Q3HUnJA3nvjZR2JeMn2Cw&hl=ko" title="하츠투하츠 최신 영상" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>최신 영상</p></div>
 <button id="more" aria-expanded="false" aria-controls="rest">더 보기</button>
 <div id="rest" hidden>
- <h2>이안 영상</h2><div id="vids"></div>
- <h2>위버스</h2><ul id="wv"></ul>
- <h2>일정</h2><ul class="e" id="plan"></ul>
- <h2>프로필</h2><p id="who"></p>
- <h2>공식 링크</h2><ul><li><a href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></li><li><a href="https://www.youtube.com/@hearts2hearts.official">유튜브 열기</a></li></ul>
+ <h3>이안 영상</h3><div id="vids"></div>
+ <section><h2>위버스</h2><ul id="wv"></ul></section>
+ <section><h2>일정</h2><ul class="e" id="plan"></ul></section>
+ <section><h2>공식 링크</h2><ul><li><a href="https://weverse.io/hearts2hearts/artist">위버스 열기</a></li><li><a href="https://www.youtube.com/@hearts2hearts.official">유튜브 열기</a></li></ul></section>
  <p class="sub" id="checked" style="margin-top:20px"></p>
  <p class="sub">팬이 만든 비공식 페이지예요. 영상은 하츠투하츠 공식 유튜브에서 바로 나와요.</p>
 </div>
@@ -61,7 +65,6 @@ function draw(){
  $('next').replaceChildren(el('div','pea',dd(n)),el('div','',link(n.url,el('strong','',n.title)),el('p','',when(n)),n.place?el('p','sub',n.place):null));
  $('plan').replaceChildren(...up.map(e=>el('li','',link(e.url,el('b','',dd(e)),el('span','',el('strong','',e.title),el('span','sub',when(e)))))));
  $('wv').replaceChildren(...data.weverse.map(w=>el('li','',link(w.url,el('span','',el('strong','',w.title),el('span','sub',ok(w.date)?day(w.date):''))))));
- $('who').textContent=`2009년 10월 9일생, 만 ${y-2009-(t<y+'-10-09'?1:0)}살. 하츠투하츠 멤버이고 데뷔 ${num(t)-num('2025-02-24')+1}일째예요.`;
  if(Date.parse(data.checkedAt||''))$('checked').textContent='일정과 위버스 마지막 확인: '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(data.checkedAt));
 }
 // 접힌 영상은 "더 보기"를 누를 때만 불러와서 첫 화면이 빨라요
