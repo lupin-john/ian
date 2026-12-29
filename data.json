@@ -1,19 +1,119 @@
 {
   "checkedAt": "2026-12-29T08:42:00Z",
   "events": [
-    {"date": "2026-12-31", "time": "20:50", "title": "2026 MBC 가요대제전", "place": "MBC 생방송, 하츠투하츠 출연", "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528027"},
-    {"date": "2027-01-09", "time": "20:00", "title": "골든디스크어워즈 1일차", "place": "베트남 하노이 VEC 야외무대", "url": "https://www.goldendisc.co.kr/ko/about"},
-    {"date": "2027-03-31", "tbd": "2027년 1분기, 날짜 미정", "title": "새 미니앨범 컴백", "place": "SM이 밝힌 계획", "url": "https://www.enpnow.com/news/articleView.html?idxno=110549"},
-    {"date": "2027-06-05", "title": "프리마베라 사운드 2027", "place": "스페인 바르셀로나 Parc del Fòrum", "url": "https://www.songkick.com/artists/10367187-hearts2hearts/calendar"}
+    {
+      "date": "2026-12-31",
+      "time": "20:50",
+      "title": "2026 MBC 가요대제전",
+      "place": "MBC 생방송, 하츠투하츠 출연",
+      "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528027"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "20:00",
+      "title": "골든디스크어워즈 1일차",
+      "place": "베트남 하노이 VEC 야외무대",
+      "url": "https://www.goldendisc.co.kr/ko/about"
+    },
+    {
+      "date": "2027-03-31",
+      "tbd": "2027년 1분기, 날짜 미정",
+      "title": "새 미니앨범 컴백",
+      "place": "SM이 밝힌 계획",
+      "url": "https://www.enpnow.com/news/articleView.html?idxno=110549"
+    },
+    {
+      "date": "2027-06-05",
+      "title": "프리마베라 사운드 2027",
+      "place": "스페인 바르셀로나 Parc del Fòrum",
+      "url": "https://www.songkick.com/artists/10367187-hearts2hearts/calendar"
+    }
   ],
   "ianVideos": [
-    {"id": "dmArJemQLaM", "title": "발리 브이로그 (w.이안)"},
-    {"id": "gQnB2BABrqI", "title": "이안에 너 있다: 첫 발리 가족여행"},
-    {"id": "x7aqs0kFNpM", "title": "이안에 너 있다: 가족 여행"}
+    {
+      "id": "dmArJemQLaM",
+      "title": "발리 브이로그 (w.이안)"
+    },
+    {
+      "id": "gQnB2BABrqI",
+      "title": "이안에 너 있다: 첫 발리 가족여행"
+    },
+    {
+      "id": "x7aqs0kFNpM",
+      "title": "이안에 너 있다: 가족 여행"
+    }
   ],
   "weverse": [
-    {"date": "2026-12-17", "title": "이안 위버스 라이브", "url": "https://weverse.io/hearts2hearts/live"},
-    {"date": "2026-12-13", "title": "이안 글: 뮤직뱅크 도쿄", "url": "https://weverse.io/hearts2hearts/artist/4-244861329"},
-    {"date": "2026-12-11", "title": "이안 글: 행복했던 발리", "url": "https://weverse.io/hearts2hearts/artist"}
+    {
+      "date": "2026-12-17",
+      "title": "이안 위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-244987627"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "이안 글: 뮤직뱅크 도쿄",
+      "url": "https://weverse.io/hearts2hearts/artist/4-244861329"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "이안 글: 행복했던 발리",
+      "url": "https://weverse.io/hearts2hearts/artist"
+    }
+  ],
+  "said": [
+    {
+      "date": "2026-12-17",
+      "text": "겨울 간식은 어묵이 좋대요. 따뜻한 국물이 넘어가는 느낌이 좋아서래요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-244987627?&begin=2081"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "우유는 얼음을 띄워서 마시는 걸 좋아한대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-244987627?&begin=935"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "연말에는 콜드와 죠지 노래를 자주 듣는대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-244987627?hl=ko&begin=1242"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "멤버들이랑 게임을 자주 한대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-244987627?&begin=420"
+    },
+    {
+      "date": "2026-12-06",
+      "text": "상을 받을 때마다, 받은 사랑에 어울리는 사람이 되고 싶다는 생각이 든대요.",
+      "source": "AAA 수상 소감",
+      "url": "https://www.starnewskorea.com/star/2026/12/07/2026120623595662790"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "내년에는 하츄들을 더 많이 만나러 가고 싶대요.",
+      "source": "AAA 인터뷰",
+      "url": "https://www.starnewskorea.com/music/2026/12/06/2026120512571563846"
+    },
+    {
+      "date": "2026-07-14",
+      "text": "탄산음료는 제로가 더 맛있대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-235750264?&begin=2888"
+    },
+    {
+      "date": "2026-07-14",
+      "text": "영화보다 드라마를 더 좋아한대요.",
+      "source": "위버스 라이브",
+      "url": "https://weverse.io/hearts2hearts/live/3-235750264?&begin=2189"
+    },
+    {
+      "date": "2026-06-22",
+      "text": "북미 쇼케이스에서 팬들이 RUDE!를 크게 따라 불러 줘서 정말 뿌듯했대요.",
+      "source": "레몬탱 쇼케이스",
+      "url": "https://isplus.com/article/view/isp202606220146"
+    }
   ]
 }
