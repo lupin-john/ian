@@ -110,9 +110,12 @@ async function load(){
  catch{if(!last)$('checked').textContent='일정을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.'}
 }
 load();setInterval(load,6e5);
-// 최신 영상은 6시간 넘게 켜 뒀다가 돌아왔을 때만 다시 불러와요 (보던 영상이 끊기지 않게)
-const born=Date.now();
-document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(Date.now()-born>216e5)location.reload();else if(Date.now()-at>6e4)load()});
+// 최신 영상 칸은 30분마다 새로 불러와요. 영상을 눌러 보는 중이면 끊기지 않게 그대로 둬요
+let fresh=Date.now(),watching=false,away=0;
+function newest(){const f=document.querySelector('#home iframe');f.replaceWith(f.cloneNode());fresh=Date.now();watching=false}
+addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement===document.querySelector('#home iframe'))watching=true}));
+setInterval(()=>{if(!document.hidden&&!watching&&Date.now()-fresh>18e5)newest()},6e4);
+document.addEventListener('visibilitychange',()=>{const t=Date.now();if(document.hidden){away=t;return}if(t-fresh>18e5&&(!watching||t-away>18e5))newest();if(t-at>6e4)load()});
 addEventListener('pageshow',e=>{if(e.persisted)load()});
 // 버튼을 누르면 주소 끝(#tmi-list 같은 것)이 바뀌고, 그 칸만 보여 줘요. 휴대폰 뒤로 가기도 돼요
 const pages=['videos','ticket','tmi-list','plan-list','weverse'];let now=null;
